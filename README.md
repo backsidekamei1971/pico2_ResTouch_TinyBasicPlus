@@ -1,3 +1,4 @@
+<img width="1052" height="617" alt="IMG_9453" src="https://github.com/user-attachments/assets/3e7240ea-1992-4768-8879-96977a1bca1f" />
 【まず最初に】【Pico2】でないと動かない<br>
 まずBootボタンを【押しながらUSB差し込む】<br>
 【Pico2】が新品の場合はuf2接続でプログラム書込み<br>
